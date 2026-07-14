@@ -1,0 +1,10 @@
+.btn-front {
+    /* Green */
+  border: 2px solid #573e99;
+  color: #0d2d3e;
+  
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 10px;
+}
