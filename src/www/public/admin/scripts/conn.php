@@ -19,7 +19,12 @@
 //      $password = "pH9Cre8h";
 //      $db = "clients_lilycaringangels";
 
-        $server = "001.sql.cloud.homegrowntechnology.net";
+//      $server = "001.sql.cloud.homegrowntechnology.net";
+//      $user = "clients";
+//      $password = "pH9Cre8h";
+//      $db = "lilycaringangels_www";
+
+        $server = "mariadb";
         $user = "clients";
         $password = "pH9Cre8h";
         $db = "lilycaringangels_www";
